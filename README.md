@@ -1,6 +1,6 @@
 # Junior Python vývojář
 
-Pracuji s Pythonem, Django a SQL. Níže jsou ukázky mých řešení kurzových zadání a webový projekt, na kterém jsem pracoval.
+Pracuji s Pythonem, Django a SQL. Níže jsou ukázky mých řešení kurzových zadání.
 
 ## Python, Django a SQL
 
@@ -10,6 +10,6 @@ Pracuji s Pythonem, Django a SQL. Níže jsou ukázky mých řešení kurzových
 | **Cinema Booking / Tickets & Orders** | V navazujících zadáních jsem řešil modely filmů, sálů a promítání, migrace a filtrování v Django ORM. Rozšíření přidává objednávky a vstupenky. Vytvoření objednávky a jejích vstupenek probíhá v jedné databázové transakci. | [Modely kina a služby](https://github.com/Vladmatiko/py-movie-moviesession-cinemahall/compare/master...develop) · [Objednávky a vstupenky](https://github.com/Vladmatiko/py-tickets-and-orders/compare/master...develop) |
 | **Actor Manager** | V Pythonu a SQLite jsem implementoval vytváření, čtení, úpravy a mazání záznamů. | [Moje změny](https://github.com/Vladmatiko/py-actor-manager/compare/master...develop) |
 
-## Další webový projekt
+## Vývoj s podporou AI
 
-**Tepování Praha 24** · TypeScript, Next.js, Drizzle ORM, Cloudflare D1. Pracoval jsem na rezervačním systému pro mobilní čištění čalounění. Projekt zahrnuje výběr termínu, kalkulaci odhadované ceny, API pro poptávky a termíny a testy cenové logiky. Zdrojový kód je v soukromém repozitáři.
+Při práci na rezervačním produktu jsem se učil používat AI při vývoji. Upřesňoval jsem požadavky, zkoušel navržené změny a získal zkušenost s uvedením produktu do provozu.
